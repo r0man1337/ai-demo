@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "AI Demo Extension",
+  "name": "AI Demo Расширение",
   "version": "1.0.0",
-  "description": "A modern Chrome extension built with Manifest V3",
+  "description": "Современное Chrome расширение с интеграцией DeepSeek AI для анализа текста",
   "permissions": [
     "activeTab",
     "storage"
@@ -12,7 +12,7 @@
   ],
   "action": {
     "default_popup": "popup.html",
-    "default_title": "AI Demo Extension"
+    "default_title": "AI Demo Расширение"
   },
   "background": {
     "service_worker": "background.js"
