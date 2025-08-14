@@ -1,0 +1,35 @@
+{
+  "name": "ai-demo-extension",
+  "version": "1.0.0",
+  "description": "A modern Chrome extension built with Manifest V3",
+  "main": "background.js",
+  "scripts": {
+    "build": "echo 'No build process needed for basic extension'",
+    "lint": "eslint *.js",
+    "format": "prettier --write *.{js,html,css,json}",
+    "zip": "zip -r ai-demo-extension.zip . -x node_modules/\\* .git/\\* *.zip package-lock.json"
+  },
+  "keywords": [
+    "chrome-extension",
+    "manifest-v3",
+    "browser-extension",
+    "ai-demo"
+  ],
+  "author": "AI Demo",
+  "license": "MIT",
+  "devDependencies": {
+    "eslint": "^8.50.0",
+    "prettier": "^3.0.3"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/username/ai-demo-extension.git"
+  },
+  "bugs": {
+    "url": "https://github.com/username/ai-demo-extension/issues"
+  },
+  "homepage": "https://github.com/username/ai-demo-extension#readme"
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Demo Extension</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AI Demo</h1>
+            <p class="subtitle">Chrome Extension</p>
+        </header>
+        
+        <main>
+            <div class="status">
+                <span class="status-indicator active"></span>
+                <span class="status-text">Extension Active</span>
+            </div>
+            
+            <div class="openai-config">
+                <div class="config-header">
+                    <span class="config-title">DeepSeek Configuration</span>
+                    <span id="apiKeyStatus" class="api-status">Not configured</span>
+                </div>
+                <div class="input-group">
+                    <input type="password" id="apiKeyInput" placeholder="Enter DeepSeek API Key" class="api-input">
+                    <button id="saveApiKey" class="save-btn">Save</button>
+                </div>
+                <div class="prompt-group">
+                    <label for="customPrompt" class="prompt-label">Custom Prompt:</label>
+                    <textarea id="customPrompt" placeholder="Enter your custom prompt (e.g., 'Translate to Russian:', 'Summarize:', 'Explain simply:')" class="prompt-input"></textarea>
+                    <button id="savePrompt" class="save-btn">Save Prompt</button>
+                </div>
+                <div class="usage-info">
+                    <p class="usage-text">• Press ` to send selected text to DeepSeek (with modal)</p>
+                    <p class="usage-text">• Press Ctrl/Cmd + ` to alert selected text</p>
+                    <p class="usage-text">• Custom prompt will be added before selected text</p>
+                </div>
+            </div>
+            
+            <div class="actions">
+                <button id="actionBtn" class="primary-btn">
+                    Execute Action
+                </button>
+                
+                <button id="settingsBtn" class="secondary-btn">
+                    Settings
+                </button>
+            </div>
+            
+            <div class="info">
+                <p class="info-text">Current tab: <span id="currentTab">Loading...</span></p>
+            </div>
+        </main>
+    </div>
+    
+    <script src="popup.js"></script>
+</body>
+</html>
